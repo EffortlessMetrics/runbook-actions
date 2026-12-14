@@ -1,6 +1,6 @@
 # runbook-actions
 
-Logi Actions SDK plugin for the **MX Creative Console**, bridging hardware to the [Runbook](https://github.com/runbook-rs) daemon.
+Logi Actions SDK plugin for the **MX Creative Console**, bridging hardware to the [Runbook](https://github.com/EffortlessMetrics/runbook-rs) daemon.
 
 ## What this repo is
 
